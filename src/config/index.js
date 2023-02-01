@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://addismeraf.com";
+const API_BASE_URL = "https://addismeraf.com";
 // const API_BASE_URL = "http://192.168.0.6:9000";
 
 const firebaseConfig = {

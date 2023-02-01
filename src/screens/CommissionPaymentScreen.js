@@ -208,7 +208,7 @@ const CommissionPaymentScreen = ({ route, navigation }) => {
                       color: "#222",
                     }}
                   >
-                    350 Br
+                    {amount} Br
                   </Text>
                 </View>
               </View>

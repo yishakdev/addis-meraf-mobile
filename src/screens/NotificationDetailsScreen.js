@@ -23,22 +23,6 @@ const NotificationDetailsScreen = ({ route, navigation }) => {
 
   async function approve() {
     try {
-      // setIsLoading(true);
-
-      // const request = await axios.post("/api/user/getTotalReferredUsers", {
-      //   id: state.id,
-      //   token: state.token,
-      // });
-
-      // setIsLoading(false);
-
-      // if (parseInt(request.data.referredUsers) < 2) {
-      //   return Alert.alert(
-      //     "",
-      //     "You Need To Invite Two Users In Order To Approve Payments."
-      //   );
-      // }
-
       setIsLoading(true);
 
       const request2 = await axios.post(
