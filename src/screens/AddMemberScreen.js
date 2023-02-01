@@ -149,7 +149,7 @@ const AddMemberScreen = ({ navigation }) => {
       setIsLoading(true);
 
       const request = await axios.post("/api/paidUserDetails", {
-        id: state.id,
+        id: null,
       });
 
       setIsLoading(false);

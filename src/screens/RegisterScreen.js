@@ -745,7 +745,7 @@ const RegisterScreen = ({ navigation }) => {
           </Text>
 
           {paidUserDetails !== null ? (
-            <View>
+            <View style={{ width: "100%" }}>
               <View style={styles.profileContainer}>
                 <Image
                   source={{
@@ -846,7 +846,7 @@ const RegisterScreen = ({ navigation }) => {
           )}
 
           {paidUserDetails !== null ? (
-            <View>
+            <View style={{ width: "100%" }}>
               <AppPrimaryButton
                 style={{ marginTop: 16 }}
                 text={
@@ -914,8 +914,8 @@ const styles = StyleSheet.create({
   profileContainer: {
     width: "100%",
     marginTop: 16,
-    marginLeft: 16,
-    marginRight: 16,
+    // marginLeft: 16,
+    // marginRight: 16,
     backgroundColor: "#FFF",
     elevation: 10,
     shadowColor: "#171717",
@@ -962,8 +962,8 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.2,
     backgroundColor: "#FFF",
     marginTop: 16,
-    marginLeft: 16,
-    marginRight: 16,
+    // marginLeft: 16,
+    // marginRight: 16,
     padding: 8,
     borderRadius: 10,
   },
