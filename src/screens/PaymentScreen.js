@@ -20,7 +20,7 @@ import { axios } from "../utils";
 import { API_BASE_URL } from "../config";
 
 const PaymentScreen = ({ route, navigation }) => {
-  const { price, round, returnVal } = route.params;
+  const { price, round, returnVal, commissionAmount } = route.params;
 
   const [isLoading, setIsLoading] = useState(false);
   const [paidUserDetails, setPaidUserDetails] = useState();
@@ -268,7 +268,9 @@ const PaymentScreen = ({ route, navigation }) => {
                   <View style={{ width: "50%" }}>
                     {/* <Text style={styles.detailsLeft}>400 BR:</Text> */}
                     <Text style={styles.detailsLeft}>2000 BR:</Text>
-                    <Text style={styles.detailsLeft}>400 BR:</Text>
+                    <Text style={styles.detailsLeft}>
+                      {commissionAmount} BR:
+                    </Text>
                   </View>
                   <View style={{ width: "50%" }}>
                     {/* <Text style={styles.detailsRight}>Digital Ekub</Text> */}

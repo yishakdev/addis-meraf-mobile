@@ -73,7 +73,7 @@ const HomeScreen = ({ navigation }) => {
     <TouchableOpacity
       style={styles.rounds}
       onPress={() => {
-        pay(item.price, item.title, item.return);
+        pay(item.price, item.title, item.return, item.commissionAmount);
       }}
     >
       <View>
@@ -88,7 +88,7 @@ const HomeScreen = ({ navigation }) => {
     </TouchableOpacity>
   );
 
-  function pay(price, round, returnVal) {
+  function pay(price, round, returnVal, commissionAmount) {
     if (parseInt(state.id) < 8) {
       return Alert.alert("Error", "You cannot pay");
     }
@@ -131,6 +131,7 @@ const HomeScreen = ({ navigation }) => {
       price: price,
       round: round,
       returnVal: returnVal,
+      commissionAmount: commissionAmount,
     });
   }
   return (

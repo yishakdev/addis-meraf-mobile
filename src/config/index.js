@@ -1,5 +1,5 @@
-const API_BASE_URL = "https://addismeraf.com";
-// const API_BASE_URL = "http://192.168.0.6:9000";
+// const API_BASE_URL = "https://addismeraf.com";
+const API_BASE_URL = "http://192.168.0.6:9000";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDTNLnZ9F9kHla8FAgBefhUJjz5cceY7Mc",
