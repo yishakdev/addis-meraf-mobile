@@ -282,14 +282,14 @@ const ApplyForAgentScreen = ({ navigation }) => {
         type: "image/jpeg",
       });
 
-      formData.append("roundReceipt", {
-        uri:
-          Platform.OS === "android"
-            ? receipt.uri
-            : receipt.uri.replace("file://", ""),
-        name: `image-${Math.ceil(Math.random() * 1000)}.jpg`,
-        type: "image/jpeg",
-      });
+      // formData.append("roundReceipt", {
+      //   uri:
+      //     Platform.OS === "android"
+      //       ? receipt.uri
+      //       : receipt.uri.replace("file://", ""),
+      //   name: `image-${Math.ceil(Math.random() * 1000)}.jpg`,
+      //   type: "image/jpeg",
+      // });
 
       const request = await axios.post("/api/user/register", formData, {
         headers: {
@@ -587,13 +587,13 @@ const ApplyForAgentScreen = ({ navigation }) => {
               <AppPrimaryButton
                 text={t("register")}
                 style={{ marginTop: 16 }}
-                onPress={() => getPaidUserDetails()}
+                onPress={() => register()}
                 disabled={isLoading}
               />
             </View>
           ) : null}
 
-          <View
+          {/* <View
             style={[stage != 4 ? { display: "none" } : null, styles.container]}
           >
             <Text style={[styles.text, { marginTop: 8 }]}>
@@ -727,7 +727,7 @@ const ApplyForAgentScreen = ({ navigation }) => {
                 />
               </View>
             ) : null}
-          </View>
+          </View> */}
         </KeyboardAwareScrollView>
       ) : (
         <LottieView

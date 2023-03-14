@@ -199,16 +199,17 @@ const RegisterScreen = ({ navigation }) => {
           return Alert.alert("Error", "Upload Receipt First!");
         }
 
-        getPaidUserDetails();
+        // getPaidUserDetails();
+        register();
         break;
     }
   }
 
   const register = async () => {
     try {
-      if (roundReceipt == null) {
-        return Alert.alert("Upload Receipt First!");
-      }
+      // if (roundReceipt == null) {
+      //   return Alert.alert("Upload Receipt First!");
+      // }
 
       setIsLoading(true);
 
@@ -222,7 +223,7 @@ const RegisterScreen = ({ navigation }) => {
       formData.append("account_number", accountNumber);
       formData.append("password", password);
       formData.append("role", "user");
-      formData.append("receiver_id", paidUserDetails.id);
+      // formData.append("receiver_id", paidUserDetails.id);
       formData.append("avatar", {
         uri:
           Platform.OS === "android"
@@ -239,14 +240,14 @@ const RegisterScreen = ({ navigation }) => {
         name: `image-${Math.ceil(Math.random() * 1000)}.jpg`,
         type: "image/jpeg",
       });
-      formData.append("roundReceipt", {
-        uri:
-          Platform.OS === "android"
-            ? receipt.uri
-            : receipt.uri.replace("file://", ""),
-        name: `image-${Math.ceil(Math.random() * 1000)}.jpg`,
-        type: "image/jpeg",
-      });
+      // formData.append("roundReceipt", {
+      //   uri:
+      //     Platform.OS === "android"
+      //       ? receipt.uri
+      //       : receipt.uri.replace("file://", ""),
+      //   name: `image-${Math.ceil(Math.random() * 1000)}.jpg`,
+      //   type: "image/jpeg",
+      // });
 
       const request = await axios.post("/api/user/register", formData, {
         headers: {
@@ -722,13 +723,13 @@ const RegisterScreen = ({ navigation }) => {
             />
             <AppPrimaryButton
               disabled={isLoading}
-              text={t("next")}
+              text={t("register")}
               style={{ marginTop: 16 }}
               onPress={() => nextStage(5)}
             />
           </View>
         ) : null}
-        <View
+        {/* <View
           style={[stage != 6 ? { display: "none" } : null, styles.container]}
         >
           <Image
@@ -865,7 +866,7 @@ const RegisterScreen = ({ navigation }) => {
               />
             </View>
           ) : null}
-        </View>
+        </View> */}
 
         {isLoading ? (
           <View
