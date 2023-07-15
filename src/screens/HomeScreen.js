@@ -73,12 +73,13 @@ const HomeScreen = ({ navigation }) => {
     <TouchableOpacity
       style={styles.rounds}
       onPress={() => {
-        pay(item.price, item.title, item.return, item.commissionAmount);
+        pay(item.price, item.id, item.return, item.commissionAmount);
       }}
     >
       <View>
         <Text style={styles.roundTitle}>
-          {t("round")} {item.title}
+          {item.title}
+          {/* {t("round")} */}
         </Text>
         <Text style={styles.roundReturn}>
           {t("return")} {item.return}
@@ -158,6 +159,16 @@ const HomeScreen = ({ navigation }) => {
       ) : (
         <View style={styles.container}>
           <Image style={styles.ad} source={{ uri: ad }} />
+          <Text
+            style={{
+              paddingLeft: 16,
+              paddingTop: 16,
+              fontSize: 18,
+              fontFamily: "Poppins-Regular",
+            }}
+          >
+            {t("choosePackage")}
+          </Text>
           <FlatList
             data={rounds}
             renderItem={renderItem}
@@ -188,7 +199,7 @@ const styles = StyleSheet.create({
   },
   rounds: {
     width: "90%",
-    height: 60,
+    // height: 60,
     marginTop: 16,
     borderRadius: 10,
     elevation: 10,
@@ -203,21 +214,23 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     paddingLeft: 8,
     paddingRight: 8,
+    paddingTop: 15,
+    paddingBottom: 15,
     marginLeft: 16,
     marginRight: 16,
   },
   roundTitle: {
-    fontSize: 20,
+    fontSize: 18,
     color: "#000",
     fontFamily: "Poppins-Bold",
   },
   roundReturn: {
-    fontSize: 16,
+    fontSize: 14,
     color: "#2FB75C",
     fontFamily: "Poppins-Medium",
   },
   roundPrice: {
-    fontSize: 24,
+    fontSize: 22,
     fontFamily: "Poppins-Bold",
     color: "#2FB75C",
   },

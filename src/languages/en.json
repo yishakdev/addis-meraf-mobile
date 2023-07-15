@@ -22,7 +22,7 @@
 
   "referralCode": "Referral Code",
   "payForDigitalGood": "Pay For Digital Book",
-  "payForDigitalGoodText": "In order to access Addis Meraf each user must pay 500 BR registration fee to acquire digital book with unique ID number. Use the following information to pay to Addis Meraf.",
+  "payForDigitalGoodText": "In order to access Addis Meraf each user must pay 1000 BR registration fee to acquire digital book with unique ID number. Use the following information to pay to Addis Meraf.",
   "amountToBePaid": "Amount To Be Paid",
   "code": "Verification Code",
   "newPassword": "New Password",
@@ -36,7 +36,7 @@
   "apply": "Apply",
   "waitForApproval": "Wait For Approval",
   "waitForApproval2": "We are reviewing Your payment please wait for a moment.",
-  "round": "Round",
+  "round": "Package",
   "return": "Return",
   "newBeginning": "New Beginning",
   "aboutUs": "About Us",
@@ -57,7 +57,7 @@
   "payment": "Payment",
   "pay": "Pay",
   "expectedIncome": "Expected Income",
-  "ekubLevel": "Ekub Level",
+  "ekubLevel": "Package Price",
   "commission": "Commission",
   "paymentDetails": "Payment Details",
   "showMore": "Show More",
@@ -69,5 +69,7 @@
   "startFirstRound2": "Please Use The Information Below To Pay",
   "point": "Point",
   "withdraw_point": "Withdraw Point",
-  "amount": "Amount Of Points"
+  "amount": "Amount Of Points",
+
+  "choosePackage": "Choose Package"
 }

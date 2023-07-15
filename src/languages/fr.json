@@ -22,7 +22,7 @@
   
     "referralCode": "Code de Parrainage",
     "payForDigitalGood": "Payer pour un livre numérique",
-    "payForDigitalGoodText": "Afin d'accéder à Addis Meraf, chaque utilisateur doit payer des frais d'inscription de 500 BR pour acquérir un livre numérique avec un numéro d'identification unique. Utilisez les informations suivantes pour payer à Addis Meraf.",
+    "payForDigitalGoodText": "Afin d'accéder à Addis Meraf, chaque utilisateur doit payer des frais d'inscription de 1000 BR pour acquérir un livre numérique avec un numéro d'identification unique. Utilisez les informations suivantes pour payer à Addis Meraf.",
     "amountToBePaid": "Montant à payer",
     "code": "Le code de vérification",
     "newPassword": "nouveau mot de passe",
@@ -36,7 +36,7 @@
     "apply": "Appliquer",
     "waitForApproval": "Attendre l'approbation",
     "waitForApproval2": "Nous examinons votre paiement, veuillez patienter un instant.",
-    "round": "Tour",
+    "round": "Emballer",
     "return": "Revenir",
     "newBeginning": "Nouveau départ",
     "aboutUs": "À propos de nous",
@@ -62,5 +62,7 @@
     "paymentDetails": "Détails de paiement",
     "showMore": "Montre plus",
     "empty": "Rien à montrer pour le moment",
-    "paymentText": "Veuillez utiliser les informations ci-dessous pour payer"
+    "paymentText": "Veuillez utiliser les informations ci-dessous pour payer",
+
+    "choosePackage": "Choisissez le forfait"
   }
