@@ -269,6 +269,8 @@ const RegisterScreen = ({ navigation }) => {
     } catch (err) {
       setIsLoading(false);
 
+      console.log(err);
+
       if (err.code === "ECONNABORTED") {
         return Alert.alert("Error", err.message);
       }
@@ -710,7 +712,7 @@ const RegisterScreen = ({ navigation }) => {
                     color: "#222",
                   }}
                 >
-                  400 Br
+                  1000 Br
                 </Text>
               </View>
             </View>

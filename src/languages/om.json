@@ -22,7 +22,7 @@
   
     "referralCode": "Koodii Rifaralaa",
     "payForDigitalGood": "Kitaaba Dijitaalaaf Kaffaltii",
-    "payForDigitalGoodText": "Addis Meraf argachuuf tokkoon tokkoon fayyadamaan kitaaba dijitaalaa lakkoofsa eenyummaa addaa qabu argachuuf kaffaltii galmee BR 500 kaffaluu qaba. ",
+    "payForDigitalGoodText": "Addis Meraf argachuuf tokkoon tokkoon fayyadamaan kitaaba dijitaalaa lakkoofsa eenyummaa addaa qabu argachuuf kaffaltii galmee BR 1000 kaffaluu qaba. ",
     "amountToBePaid": "Maallaqa Kaffalamuu Qabu",
     "code": "Koodii Mirkaneessaa",
     "newPassword": "Jecha Darbii Haaraa",
@@ -36,7 +36,7 @@
     "apply": "Hojiirra oolchuu",
     "waitForApproval": "Raggaasifamuu Eegaa",
     "waitForApproval2": "Kaffaltii Keessan ilaalaa jirra yeroo muraasaaf eegaa.",
-    "round": "Marsaa",
+    "round": "Kuufama",
     "return": "Deebisuu",
     "newBeginning": "Jalqaba Haaraa",
     "aboutUs": "Waa'ee Keenya",
@@ -62,5 +62,7 @@
     "paymentDetails": "Bal'ina Kaffaltii",
     "showMore": "Dabalata agarsiisi",
     "empty": "Ammallee Waan Agarsiisu Hin Jiru",
-    "paymentText": "Odeeffannoo Armaan Gaditti Fayyadamaa Kaffaltii"
+    "paymentText": "Odeeffannoo Armaan Gaditti Fayyadamaa Kaffaltii",
+
+    "choosePackage": "Shakalla filadhu"
   }

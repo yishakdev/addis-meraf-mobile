@@ -26,6 +26,8 @@ const PaymentScreen = ({ route, navigation }) => {
   const [paidUserDetails, setPaidUserDetails] = useState();
   const [receipt, setReceipt] = useState(null);
 
+  const [type, setType] = useState("normal");
+
   const [state] = useStateValue();
 
   const { t } = useTranslation();
@@ -46,7 +48,21 @@ const PaymentScreen = ({ route, navigation }) => {
       setIsLoading(false);
 
       if (request.status == 200) {
-        setPaidUserDetails(request.data);
+        if (request.data == null) {
+          setType("breaker");
+          setPaidUserDetails({
+            first_name: "Asfaw Abebe and",
+            last_name: "Minilik Dibabe",
+            phone: "+251973138074",
+            avatar: "avatar.jpg",
+            bank_name: "Commercial bank of Ethiopia",
+            account_holder_name: "Asfaw Abebe and Minilik Dibabe",
+            account_number: "1000539404761",
+          });
+        } else {
+          setType("normal");
+          setPaidUserDetails(request.data);
+        }
       }
     } catch (err) {
       setIsLoading(false);
@@ -95,6 +111,7 @@ const PaymentScreen = ({ route, navigation }) => {
       formData.append("token", state.token);
       formData.append("round", round);
       formData.append("amount", price);
+      formData.append("type", type);
       formData.append("receipt", {
         uri:
           Platform.OS === "android"

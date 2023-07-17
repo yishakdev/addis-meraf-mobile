@@ -29,7 +29,7 @@ const TabNavigator = () => {
                     ? require("../../assets/images/icons/tab-bar/ic-home.png")
                     : require("../../assets/images/icons/tab-bar/ic-home-selected.png")
                 }
-                style={{ width: 30, height: 30 }}
+                style={{ width: 28, height: 28 }}
               />
             );
           },
@@ -47,7 +47,7 @@ const TabNavigator = () => {
                     ? require("../../assets/images/icons/tab-bar/ic-notification.png")
                     : require("../../assets/images/icons/tab-bar/ic-notification-selected.png")
                 }
-                style={{ width: 30, height: 30 }}
+                style={{ width: 28, height: 28 }}
               />
             );
           },
@@ -83,7 +83,7 @@ const TabNavigator = () => {
                     ? require("../../assets/images/icons/tab-bar/ic-profile.png")
                     : require("../../assets/images/icons/tab-bar/ic-profile-selected.png")
                 }
-                style={{ width: 30, height: 30 }}
+                style={{ width: 28, height: 28 }}
               />
             );
           },
@@ -101,7 +101,7 @@ const TabNavigator = () => {
                     ? require("../../assets/images/icons/tab-bar/ic-settings.png")
                     : require("../../assets/images/icons/tab-bar/ic-settings-selected.png")
                 }
-                style={{ width: 30, height: 30 }}
+                style={{ width: 28, height: 28 }}
               />
             );
           },
