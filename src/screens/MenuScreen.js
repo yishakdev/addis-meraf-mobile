@@ -9,6 +9,7 @@ import {
   AppToolbarBack,
 } from "../components";
 import { useStateValue } from "../context";
+import { API_BASE_URL } from "../config";
 
 const MenuScreen = ({ navigation }) => {
   const [state] = useStateValue();
@@ -18,10 +19,15 @@ const MenuScreen = ({ navigation }) => {
   const onShare = async () => {
     try {
       await Share.share({
+        // message:
+        //   "Addis Meraf, Download the 'Addis Meraf' App From Google Play Store and Use the Referral Code '" +
+        //   state.referral_code +
+        //   "' to Register.",
         message:
-          "Addis Meraf, Download the 'Addis Meraf' App From Google Play Store and Use the Referral Code '" +
-          state.referral_code +
-          "' to Register.",
+          "Click On This Link To Register To Addis Meraf " +
+          API_BASE_URL +
+          "/user/register?referred_by=" +
+          state.referral_code,
       });
     } catch (error) {
       alert(error.message);

@@ -31,6 +31,11 @@
       "ios": {
         "resourceClass": "m1-medium"
       }
+    },
+    "preview4": {
+      "ios": {
+        "simulator": true
+      }
     }
   },
   "submit": {
